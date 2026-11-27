@@ -153,3 +153,7 @@ Menampung jadwal wawancara yang berelasi dengan kandidat.
 ## 📸 Dokumentasi Program
 
 Berikut adalah dokumentasi tampilan antarmuka dan rekaman demonstrasi program.
+
+
+https://github.com/user-attachments/assets/91d351d3-92ca-4905-b545-9b5ac4009484
+
