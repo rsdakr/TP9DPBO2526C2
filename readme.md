@@ -5,7 +5,7 @@ Saya **Muhammad Rusydi Akramallah** dengan NIM **2508255** mengerjakan Tugas Pra
 
 ---
 
-## 📌 Deskripsi Proyek
+## Deskripsi Proyek
 Proyek ini merupakan implementasi aplikasi web berbasis **PHP Native** menggunakan arsitektur **Model-View-Presenter (MVP)** dengan pendekatan **Strict Passive View (*Dumb View*)**. 
 
 Aplikasi ini bertema **Sistem Manajemen Rekrutmen & HR**, yang mengelola dua modul data yang saling berelasi:
@@ -14,7 +14,7 @@ Aplikasi ini bertema **Sistem Manajemen Rekrutmen & HR**, yang mengelola dua mod
 
 ---
 
-## 🚀 Fitur Utama
+## Fitur Utama
 * **CRUD Data Kandidat**:
   * **Create**: Menambahkan data kandidat baru.
   * **Read**: Menampilkan daftar kandidat dalam tabel yang terurut berdasarkan skor tes tertinggi.
@@ -29,14 +29,10 @@ Aplikasi ini bertema **Sistem Manajemen Rekrutmen & HR**, yang mengelola dua mod
   * Menggunakan `FOREIGN KEY (kandidat_id) REFERENCES kandidat(id) ON DELETE CASCADE ON UPDATE CASCADE`.
 * **Prinsip Strict Passive View**:
   * Layer View benar-benar pasif: **tidak ada** `require_once` class Model/Entity, **tidak ada** perulangan (`foreach`), dan **tidak ada** fungsi agregasi/penghitungan (`count()`). Seluruh markup tabel dan opsi formulir dirakit di Presenter.
-* **Interface Contracts**:
-  * Menerapkan kontrak interface (`KontrakModel`, `KontrakView`, `KontrakPresenter`) pada setiap modul untuk memastikan modularitas, *abstraction*, dan *decoupling*.
-* **Navigasi Tab Antar Modul**:
-  * Dilengkapi tombol navigasi tab di bagian atas untuk memudahkan pengguna beralih antara Data Kandidat dan Jadwal Interview.
 
 ---
 
-## 🛠 Desain Komponen Arsitektur MVP
+## Desain Komponen Arsitektur MVP
 
 Aplikasi ini membagi tanggung jawab komponen ke dalam tiga layer utama:
 
@@ -62,7 +58,7 @@ Bertindak sebagai otak penghubung antara Model dan View.
 
 ---
 
-## 📂 Struktur Proyek
+## Struktur Proyek
 
 ```text
 project/
@@ -95,7 +91,7 @@ project/
 
 ---
 
-## 🔄 Alur Program (Program Flow)
+## Alur Program (Program Flow)
 
 ### 1. Menampilkan Daftar Data (Read)
 1. Pengguna membuka URL aplikasi (`index.php` untuk Kandidat atau `jadwal.php` untuk Jadwal Interview).
@@ -123,34 +119,7 @@ project/
 
 ---
 
-## 🗄 Desain Database
-
-### Tabel `kandidat`
-Menampung informasi pelamar kerja.
-| Kolom | Tipe Data | Keterangan |
-| :--- | :--- | :--- |
-| `id` | `INT(11)` | Primary Key, Auto Increment |
-| `nama` | `VARCHAR(100)` | Nama lengkap kandidat |
-| `posisi` | `VARCHAR(100)` | Posisi yang dilamar |
-| `domisili` | `VARCHAR(100)` | Kota tempat tinggal |
-| `skorTes` | `INT(11)` | Nilai hasil tes masuk (0 - 100) |
-| `pengalamanTahun` | `INT(11)` | Pengalaman kerja dalam hitungan tahun |
-
-### Tabel `jadwal_interview`
-Menampung jadwal wawancara yang berelasi dengan kandidat.
-| Kolom | Tipe Data | Keterangan |
-| :--- | :--- | :--- |
-| `id` | `INT(11)` | Primary Key, Auto Increment |
-| `kandidat_id` | `INT(11)` | **Foreign Key** ke `kandidat(id)` |
-| `pewawancara` | `VARCHAR(100)` | Nama pewawancara / interviewer |
-| `tanggal` | `VARCHAR(50)` | Tanggal pelaksanaan wawancara |
-| `jam` | `VARCHAR(20)` | Waktu pelaksanaan wawancara |
-| `ruangan` | `VARCHAR(100)` | Ruang pertemuan / media interview (misal: Zoom/Meet) |
-| `status` | `ENUM(...)` | Pilihan status: `'Dijadwalkan'`, `'Selesai'`, `'Dibatalkan'` |
-
----
-
-## 📸 Dokumentasi Program
+## Dokumentasi Program
 
 Berikut adalah dokumentasi tampilan antarmuka dan rekaman demonstrasi program.
 
